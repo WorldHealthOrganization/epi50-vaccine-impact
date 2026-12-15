@@ -178,7 +178,7 @@ get_regression_data = function(case, metric) {
   fvps_dt = table("coverage") %>%
     lazy_dt() %>%
     # Subset pathogens...
-    filter(d_v_a_id %in% unique(impact_dt$d_v_a_id)) %>%
+    filter(d_v_a_id %in% !!unique(impact_dt$d_v_a_id)) %>%
     # Summarise over age...
     group_by(d_v_a_id, country, year) %>%
     summarise(fvps_abs = sum(fvps)) %>%
