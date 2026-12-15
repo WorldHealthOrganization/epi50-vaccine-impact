@@ -197,7 +197,7 @@ run_history = function(metric) {
     full_join(y  = all_fvps_dt, 
               by = c("d_v_a_id", "country", "year", "sample")) %>%
     arrange(d_v_a_id, country, year, sample) %>%
-    filter(!d_v_a_id %in% extern_id) %>%
+    filter(!d_v_a_id %in% !!extern_id) %>%
     # Append impact ratio...
     left_join(y  = initial_ratio_dt, 
               by = c("d_v_a_id", "country", "sample")) %>%

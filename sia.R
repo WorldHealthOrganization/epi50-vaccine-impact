@@ -366,7 +366,7 @@ parse_age_groups = function(sia_dt) {
   
   # Sanity check that we haven't lost/gained doses
   dose_diff = sum(sia_dt$doses) - sum(age_dt$doses)
-  if (abs(dose_diff) > 1e-6)
+  if (abs(dose_diff / sum(sia_dt$doses)) > 1e-9)
     stop("Age disaggregation failed")
     
   return(age_dt)

@@ -1,0 +1,9 @@
+WHO Immunization Information System (WIISE), immunization coverage (coverage--2021.xlsx), WHO, 2023. Underlying data provided by WHO Member States.
+
+The original WHO download link (https://whowiise.blob.core.windows.net/upload/coverage--2021.xlsx) no longer works. wiise_coverage.xlsx is an unaltered copy of that file as archived by the Internet Archive on 24 June 2023, accessed 15 December 2026:
+
+https://web.archive.org/web/20230624185150/https://whowiise.blob.core.windows.net/upload/coverage--2021.xlsx
+
+SHA-256: 349d34959ece1d84d68b1e362f6aa5bb0ac203a3e0e1c9bcb3d295a789e42cda
+
+Used under the WHO terms and conditions for datasets: https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions

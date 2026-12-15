@@ -2539,7 +2539,7 @@ append_d_v_t_name = function(dt) {
       select(-all_of(x)) %>%
       # Rename and reorder columns...
       rename(.x := all_of(x_name)) %>%
-      mutate(.x = factor(.x, x_ord)) %>%
+      mutate(.x = factor(.x, !!x_ord)) %>%
       rename(!!x := .x) %>%
       select(all_names(dt)) %>%
       as.data.table()

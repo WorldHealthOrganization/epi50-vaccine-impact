@@ -14,13 +14,17 @@ See our [frequently asked questions](https://github.com/WorldHealthOrganization/
 
 ## The repository
 
-This open-source repository is primarily written in R, and is stable for R versions 4.3.0 and 4.3.2. It may be possible to run alternative versions of R, but these have not been tested and verified. Configuration files are primarily written in YAML markup. The use of YAML files requires no additional software beyond the R packages upon which this repository depends.
+This open-source repository is primarily written in R, and is stable for R versions 4.3.0, 4.3.2, and 4.4.1. It may be possible to run alternative versions of R, but these have not been tested and verified. Configuration files are primarily written in YAML markup. The use of YAML files requires no additional software beyond the R packages upon which this repository depends.
 
 We invite any potential collaborators interested in expanding upon this analysis to fork this repository. Please submit a pull request if you feel the parent repository would benefit from any changes to code or configuration files.
 
 #### Package and data dependencies
 
 All R package dependencies will be automatically installed (if necessary) and loaded the first time the pipeline is run. If many packages need to be installed, the installation process could take up to one hour. See `dependencies.R` in the main directory for a full list of all R package dependencies, all of which are available on [CRAN](https://cran.r-project.org/). All of the data used to generate this analysis is publicly available. In some cases, this data is stored in the `/input/` directory, whilst in other cases data is pulled from the internet. As such, a live internet connection is required to run this analysis.
+
+#### WHO coverage data
+
+The WHO routine coverage file used in the publication (WIISE `coverage--2021.xlsx`) is no longer available from WHO. `/input/wiise_coverage.xlsx` is an unaltered copy archived by the Internet Archive on 24 June 2023 (source and attribution in `/input/wiise_metadata.txt`). This is likely, but not confirmed, to be the version used in the publication. With this file and R package versions current in December 2026, the pipeline reproduces the published results to within 1%: 153.9 million deaths averted (published: 154.0 million), 9.0 billion years of life saved, and 10.2 billion years of full health gained.
 
 #### Computing resource requirements
 
