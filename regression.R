@@ -396,7 +396,8 @@ append_covariates = function(d_v_a_id, models, covars, target) {
   covars_retain = covars[covars_used] %>%
     unlist(covars) %>%
     str_remove("^.*\\(+") %>%
-    str_remove("\\)+$")
+    str_remove("\\)+$") %>%
+    unname()
   
   # ---- Define covariates to be lagged ----
   
