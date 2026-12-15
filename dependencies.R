@@ -8,7 +8,7 @@
 # ---- R version check ----
 
 # R versions for which this project has been tested and is stable
-stable_versions = c("4.3.0", "4.3.2")
+stable_versions = c("4.3.0", "4.3.2", "4.4.1")
 
 # R versions for which this project is stable (as a string)
 stable_str = paste(stable_versions, collapse = ", ")

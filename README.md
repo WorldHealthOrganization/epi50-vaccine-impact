@@ -14,7 +14,7 @@ See our [frequently asked questions](https://github.com/WorldHealthOrganization/
 
 ## The repository
 
-This open-source repository is primarily written in R, and is stable for R versions 4.3.0 and 4.3.2. It may be possible to run alternative versions of R, but these have not been tested and verified. Configuration files are primarily written in YAML markup. The use of YAML files requires no additional software beyond the R packages upon which this repository depends.
+This open-source repository is primarily written in R, and is stable for R versions 4.3.0, 4.3.2, and 4.4.1. It may be possible to run alternative versions of R, but these have not been tested and verified. Configuration files are primarily written in YAML markup. The use of YAML files requires no additional software beyond the R packages upon which this repository depends.
 
 We invite any potential collaborators interested in expanding upon this analysis to fork this repository. Please submit a pull request if you feel the parent repository would benefit from any changes to code or configuration files.
 
