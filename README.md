@@ -113,7 +113,7 @@ Solution: Consider one of these two possible solutions. One, reconfigure your ma
 ## Authors
 
 #### Development and maintenance:
-* Andrew J. Shattock (shattocka@who.int, andrewjames.shattock@unibas.ch)
+* Andrew J. Shattock (shattocka@who.int, andrewshattock85@gmail.com)
 
 #### Contributors:
 * Helen C. Johnson
