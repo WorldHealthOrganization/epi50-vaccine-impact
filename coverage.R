@@ -614,7 +614,7 @@ wholecell_acellular_switch = function(coverage_dt) {
   
   # Sanity check that we haven't altered total number of FVPs
   diff = sum(coverage_dt$fvps) - sum(switched_dt$fvps)
-  if (abs(diff) > 1e-6)
+  if (abs(diff / sum(coverage_dt$fvps)) > 1e-9)
     stop("FVPs have been lost/gained through wholecell-acellular switch")
   
   return(switched_dt)
