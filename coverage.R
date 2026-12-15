@@ -135,22 +135,9 @@ coverage_wiise = function(vimc_countries_dt) {
   
   # ---- Load data ----
   
-  # File path for already-downloaded WIISE coverage data
-  raw_file = paste0(o$pth$input, "wiise_coverage.csv")
-  
-  # If file has already been downloaded, read it now
-  if (file.exists(raw_file)) {
-    raw_dt = fread(raw_file)
-    
-  } else {  # Otherwise we'll need to download
-    
-    # Non-VIMC coverage taken from WIISE database
-    raw_url = "https://whowiise.blob.core.windows.net/upload/coverage--2021.xlsx"
-    raw_dt  = read_url_xls(raw_url, sheet = 1)
-    
-    # Save csv file locally for easy re-loading
-    fwrite(raw_dt, file = raw_file)
-  }
+  # Non-VIMC coverage taken from WIISE database (archived copy, see input/wiise_metadata.txt)
+  raw_dt = readxl::read_excel(paste0(o$pth$input, "wiise_coverage.xlsx"), sheet = 1) %>%
+    as.data.table()
   
   # ---- Wrangle WIISE data ----
   

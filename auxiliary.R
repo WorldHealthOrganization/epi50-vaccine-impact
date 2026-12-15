@@ -345,29 +345,6 @@ read_rds = function(pth, ..., err = TRUE) {
 }
 
 # ---------------------------------------------------------
-# Load Excel files from URL
-# ---------------------------------------------------------
-read_url_xls = function(url, sheet = 1) {
-  
-  # Create temporary file
-  xls = tempfile()
-  
-  # Download from URL to temporary file
-  download.file(url, xls, quiet = TRUE, mode = 'wb')
-  
-  # Read the xls file (xlsx also handled)
-  url_dt = readxl::read_excel(
-    path  = xls, 
-    sheet = sheet) %>%
-    as.data.table()
-  
-  # Delete temporary file
-  file.remove(xls)
-  
-  return(url_dt)
-}
-
-# ---------------------------------------------------------
 # Inverse of cumsum - use to extract the vector which created a cumsum
 # ---------------------------------------------------------
 rev_cumsum = function(x) {
