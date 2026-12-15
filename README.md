@@ -22,6 +22,10 @@ We invite any potential collaborators interested in expanding upon this analysis
 
 All R package dependencies will be automatically installed (if necessary) and loaded the first time the pipeline is run. If many packages need to be installed, the installation process could take up to one hour. See `dependencies.R` in the main directory for a full list of all R package dependencies, all of which are available on [CRAN](https://cran.r-project.org/). All of the data used to generate this analysis is publicly available. In some cases, this data is stored in the `/input/` directory, whilst in other cases data is pulled from the internet. As such, a live internet connection is required to run this analysis.
 
+#### WHO coverage data
+
+The WHO routine coverage file used in the publication (WIISE `coverage--2021.xlsx`) is no longer available from WHO. `/input/wiise_coverage.xlsx` is an unaltered copy archived by the Internet Archive on 24 June 2023 (source and attribution in `/input/wiise_metadata.txt`). This is likely, but not confirmed, to be the version used in the publication. With this file and R package versions current in December 2026, the pipeline reproduces the published results to within 1%: 153.9 million deaths averted (published: 154.0 million), 9.0 billion years of life saved, and 10.2 billion years of full health gained.
+
 #### Computing resource requirements
 
 No special cluster computing resources are required to run this analysis. Local parallelisation is used throughout the pipeline to improve runtime, however this parallelisation is only available on UNIX operating systems. Running this analysis on Windows operating systems is still possible, yet will be considerably slower. Expect the full analysis (excluding any package installations) to take around one hour on a UNIX machine and two to four hours on a Windows machine, dependant on machine specifications. R console output will keep the user updated with runtime progress.
